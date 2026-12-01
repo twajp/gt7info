@@ -1,32 +1,6 @@
 {
-  "timestamp": "2026-11-30T04:32:15.393101+00:00",
+  "timestamp": "2026-12-01T12:20:07.134217+00:00",
   "used": {
-    "942": {
-      "maker_id": 7,
-      "maker_name": "Chevrolet",
-      "car_id": 942,
-      "car_name": "Corvette ZR-1 (C4) '89",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [
-        {
-          "maker_id": 7,
-          "maker_name": "Chevrolet",
-          "car_id": "3449",
-          "car_name": "Corvette C7 ZR1 '19",
-          "engine_name": "LT5-Corvette-C7"
-        }
-      ],
-      "price": 90900,
-      "price_jp": 9090000,
-      "isOld": true,
-      "lastAppearance": "2026/10/18",
-      "lastSeen": "2026/10/24",
-      "sinceLastAppearance": 43,
-      "sinceLastSeen": 37
-    },
     "3611": {
       "maker_id": 43,
       "maker_name": "Toyota",
@@ -42,26 +16,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/18",
       "lastSeen": "2026/10/24",
-      "sinceLastAppearance": 43,
-      "sinceLastSeen": 37
-    },
-    "3549": {
-      "maker_id": 69,
-      "maker_name": "Volvo",
-      "car_id": 3549,
-      "car_name": "240 SE Estate '93",
-      "car_group": "N",
-      "country_id": 12,
-      "country_name": "Sweden",
-      "country_code": "se",
-      "engine_swaps": [],
-      "price": 48600,
-      "price_jp": 4860000,
-      "isOld": true,
-      "lastAppearance": "2026/10/19",
-      "lastSeen": "2026/10/25",
-      "sinceLastAppearance": 42,
-      "sinceLastSeen": 36
+      "sinceLastAppearance": 44,
+      "sinceLastSeen": 38
     },
     "1506": {
       "maker_id": 112,
@@ -78,8 +34,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/26",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 35
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 36
     },
     "301": {
       "maker_id": 25,
@@ -104,26 +60,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/19",
       "lastSeen": "2026/10/26",
-      "sinceLastAppearance": 42,
-      "sinceLastSeen": 35
-    },
-    "1973": {
-      "maker_id": 125,
-      "maker_name": "Abarth",
-      "car_id": 1973,
-      "car_name": "Abarth 500 '09",
-      "car_group": "N",
-      "country_id": 7,
-      "country_name": "Italy",
-      "country_code": "it",
-      "engine_swaps": [],
-      "price": 23500,
-      "price_jp": 2350000,
-      "isOld": false,
-      "lastAppearance": "2026/10/19",
-      "lastSeen": "2026/10/26",
-      "sinceLastAppearance": 42,
-      "sinceLastSeen": 35
+      "sinceLastAppearance": 43,
+      "sinceLastSeen": 36
     },
     "1365": {
       "maker_id": 5,
@@ -140,8 +78,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/18",
       "lastSeen": "2026/10/26",
-      "sinceLastAppearance": 43,
-      "sinceLastSeen": 35
+      "sinceLastAppearance": 44,
+      "sinceLastSeen": 36
     },
     "293": {
       "maker_id": 15,
@@ -166,8 +104,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 35
     },
     "821": {
       "maker_id": 15,
@@ -192,8 +130,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 35
     },
     "1542": {
       "maker_id": 7,
@@ -218,8 +156,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 35
     },
     "1504": {
       "maker_id": 110,
@@ -236,8 +174,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 35
     },
     "3555": {
       "maker_id": 13,
@@ -262,8 +200,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/28",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 33
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 34
     },
     "1508": {
       "maker_id": 25,
@@ -288,8 +226,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/28",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 33
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 34
     },
     "1527": {
       "maker_id": 12,
@@ -306,8 +244,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/28",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 33
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 34
     },
     "51": {
       "maker_id": 25,
@@ -324,8 +262,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/22",
       "lastSeen": "2026/10/29",
-      "sinceLastAppearance": 39,
-      "sinceLastSeen": 32
+      "sinceLastAppearance": 40,
+      "sinceLastSeen": 33
     },
     "3471": {
       "maker_id": 43,
@@ -350,8 +288,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/29",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 32
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 33
     },
     "1044": {
       "maker_id": 43,
@@ -368,8 +306,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/29",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 32
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 33
     },
     "3356": {
       "maker_id": 51,
@@ -394,8 +332,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/22",
       "lastSeen": "2026/10/30",
-      "sinceLastAppearance": 39,
-      "sinceLastSeen": 31
+      "sinceLastAppearance": 40,
+      "sinceLastSeen": 32
     },
     "3358": {
       "maker_id": 136,
@@ -412,8 +350,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/22",
       "lastSeen": "2026/10/30",
-      "sinceLastAppearance": 39,
-      "sinceLastSeen": 31
+      "sinceLastAppearance": 40,
+      "sinceLastSeen": 32
     },
     "104": {
       "maker_id": 28,
@@ -438,8 +376,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/30",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 31
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 32
     },
     "799": {
       "maker_id": 25,
@@ -464,8 +402,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/24",
       "lastSeen": "2026/10/31",
-      "sinceLastAppearance": 37,
-      "sinceLastSeen": 30
+      "sinceLastAppearance": 38,
+      "sinceLastSeen": 31
     },
     "1545": {
       "maker_id": 112,
@@ -482,8 +420,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/26",
       "lastSeen": "2026/11/01",
-      "sinceLastAppearance": 35,
-      "sinceLastSeen": 29
+      "sinceLastAppearance": 36,
+      "sinceLastSeen": 30
     },
     "3359": {
       "maker_id": 136,
@@ -508,8 +446,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/25",
       "lastSeen": "2026/11/01",
-      "sinceLastAppearance": 36,
-      "sinceLastSeen": 29
+      "sinceLastAppearance": 37,
+      "sinceLastSeen": 30
     },
     "3654": {
       "maker_id": 110,
@@ -526,8 +464,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/11/02",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 28
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 29
     },
     "3653": {
       "maker_id": 9,
@@ -544,8 +482,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/11/02",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 28
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 29
     },
     "1027": {
       "maker_id": 65,
@@ -570,8 +508,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/26",
       "lastSeen": "2026/11/02",
-      "sinceLastAppearance": 35,
-      "sinceLastSeen": 28
+      "sinceLastAppearance": 36,
+      "sinceLastSeen": 29
     },
     "145": {
       "maker_id": 10,
@@ -588,8 +526,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/26",
       "lastSeen": "2026/11/02",
-      "sinceLastAppearance": 35,
-      "sinceLastSeen": 28
+      "sinceLastAppearance": 36,
+      "sinceLastSeen": 29
     },
     "3443": {
       "maker_id": 110,
@@ -606,8 +544,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/28",
       "lastSeen": "2026/11/03",
-      "sinceLastAppearance": 33,
-      "sinceLastSeen": 27
+      "sinceLastAppearance": 34,
+      "sinceLastSeen": 28
     },
     "1985": {
       "maker_id": 52,
@@ -632,8 +570,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/28",
       "lastSeen": "2026/11/03",
-      "sinceLastAppearance": 33,
-      "sinceLastSeen": 27
+      "sinceLastAppearance": 34,
+      "sinceLastSeen": 28
     },
     "1384": {
       "maker_id": 28,
@@ -658,8 +596,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/27",
       "lastSeen": "2026/11/03",
-      "sinceLastAppearance": 34,
-      "sinceLastSeen": 27
+      "sinceLastAppearance": 35,
+      "sinceLastSeen": 28
     },
     "1458": {
       "maker_id": 28,
@@ -684,8 +622,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/26",
       "lastSeen": "2026/11/03",
-      "sinceLastAppearance": 35,
-      "sinceLastSeen": 27
+      "sinceLastAppearance": 36,
+      "sinceLastSeen": 28
     },
     "959": {
       "maker_id": 5,
@@ -702,8 +640,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/25",
       "lastSeen": "2026/11/03",
-      "sinceLastAppearance": 36,
-      "sinceLastSeen": 27
+      "sinceLastAppearance": 37,
+      "sinceLastSeen": 28
     },
     "1796": {
       "maker_id": 86,
@@ -728,8 +666,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/25",
       "lastSeen": "2026/11/03",
-      "sinceLastAppearance": 36,
-      "sinceLastSeen": 27
+      "sinceLastAppearance": 37,
+      "sinceLastSeen": 28
     },
     "1541": {
       "maker_id": 5,
@@ -746,8 +684,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/28",
       "lastSeen": "2026/11/04",
-      "sinceLastAppearance": 33,
-      "sinceLastSeen": 26
+      "sinceLastAppearance": 34,
+      "sinceLastSeen": 27
     },
     "1385": {
       "maker_id": 39,
@@ -764,8 +702,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/27",
       "lastSeen": "2026/11/04",
-      "sinceLastAppearance": 34,
-      "sinceLastSeen": 26
+      "sinceLastAppearance": 35,
+      "sinceLastSeen": 27
     },
     "810": {
       "maker_id": 43,
@@ -790,8 +728,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/30",
       "lastSeen": "2026/11/05",
-      "sinceLastAppearance": 31,
-      "sinceLastSeen": 25
+      "sinceLastAppearance": 32,
+      "sinceLastSeen": 26
     },
     "1410": {
       "maker_id": 110,
@@ -808,8 +746,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/05",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 25
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 26
     },
     "3403": {
       "maker_id": 46,
@@ -834,8 +772,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/05",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 25
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 26
     },
     "3341": {
       "maker_id": 140,
@@ -860,8 +798,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/30",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 31,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 32,
+      "sinceLastSeen": 25
     },
     "24": {
       "maker_id": 28,
@@ -886,8 +824,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 25
     },
     "204": {
       "maker_id": 15,
@@ -912,8 +850,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 25
     },
     "396": {
       "maker_id": 15,
@@ -938,8 +876,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 25
     },
     "1426": {
       "maker_id": 13,
@@ -964,8 +902,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/28",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 33,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 34,
+      "sinceLastSeen": 25
     },
     "3442": {
       "maker_id": 57,
@@ -990,8 +928,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/28",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 33,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 34,
+      "sinceLastSeen": 25
     },
     "3612": {
       "maker_id": 43,
@@ -1008,8 +946,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/1",
       "lastSeen": "2026/11/07",
-      "sinceLastAppearance": 29,
-      "sinceLastSeen": 23
+      "sinceLastAppearance": 30,
+      "sinceLastSeen": 24
     },
     "82": {
       "maker_id": 43,
@@ -1034,8 +972,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/1",
       "lastSeen": "2026/11/07",
-      "sinceLastAppearance": 29,
-      "sinceLastSeen": 23
+      "sinceLastAppearance": 30,
+      "sinceLastSeen": 24
     },
     "1370": {
       "maker_id": 51,
@@ -1060,8 +998,8 @@
       "isOld": false,
       "lastAppearance": "2026/10/30",
       "lastSeen": "2026/11/07",
-      "sinceLastAppearance": 31,
-      "sinceLastSeen": 23
+      "sinceLastAppearance": 32,
+      "sinceLastSeen": 24
     },
     "207": {
       "maker_id": 43,
@@ -1086,8 +1024,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/1",
       "lastSeen": "2026/11/08",
-      "sinceLastAppearance": 29,
-      "sinceLastSeen": 22
+      "sinceLastAppearance": 30,
+      "sinceLastSeen": 23
     },
     "334": {
       "maker_id": 34,
@@ -1112,8 +1050,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/31",
       "lastSeen": "2026/11/09",
-      "sinceLastAppearance": 30,
-      "sinceLastSeen": 21
+      "sinceLastAppearance": 31,
+      "sinceLastSeen": 22
     },
     "3438": {
       "maker_id": 125,
@@ -1138,8 +1076,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/31",
       "lastSeen": "2026/11/09",
-      "sinceLastAppearance": 30,
-      "sinceLastSeen": 21
+      "sinceLastAppearance": 31,
+      "sinceLastSeen": 22
     },
     "688": {
       "maker_id": 15,
@@ -1164,8 +1102,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/4",
       "lastSeen": "2026/11/10",
-      "sinceLastAppearance": 26,
-      "sinceLastSeen": 20
+      "sinceLastAppearance": 27,
+      "sinceLastSeen": 21
     },
     "1373": {
       "maker_id": 11,
@@ -1182,8 +1120,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/3",
       "lastSeen": "2026/11/10",
-      "sinceLastAppearance": 27,
-      "sinceLastSeen": 20
+      "sinceLastAppearance": 28,
+      "sinceLastSeen": 21
     },
     "1544": {
       "maker_id": 110,
@@ -1200,8 +1138,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/2",
       "lastSeen": "2026/11/10",
-      "sinceLastAppearance": 28,
-      "sinceLastSeen": 20
+      "sinceLastAppearance": 29,
+      "sinceLastSeen": 21
     },
     "709": {
       "maker_id": 28,
@@ -1233,8 +1171,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/31",
       "lastSeen": "2026/11/10",
-      "sinceLastAppearance": 30,
-      "sinceLastSeen": 20
+      "sinceLastAppearance": 31,
+      "sinceLastSeen": 21
     },
     "205": {
       "maker_id": 21,
@@ -1259,8 +1197,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/3",
       "lastSeen": "2026/11/11",
-      "sinceLastAppearance": 27,
-      "sinceLastSeen": 19
+      "sinceLastAppearance": 28,
+      "sinceLastSeen": 20
     },
     "1523": {
       "maker_id": 12,
@@ -1285,8 +1223,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/1",
       "lastSeen": "2026/11/11",
-      "sinceLastAppearance": 29,
-      "sinceLastSeen": 19
+      "sinceLastAppearance": 30,
+      "sinceLastSeen": 20
     },
     "3431": {
       "maker_id": 136,
@@ -1311,8 +1249,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/5",
       "lastSeen": "2026/11/12",
-      "sinceLastAppearance": 25,
-      "sinceLastSeen": 18
+      "sinceLastAppearance": 26,
+      "sinceLastSeen": 19
     },
     "829": {
       "maker_id": 18,
@@ -1337,8 +1275,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/4",
       "lastSeen": "2026/11/12",
-      "sinceLastAppearance": 26,
-      "sinceLastSeen": 18
+      "sinceLastAppearance": 27,
+      "sinceLastSeen": 19
     },
     "3513": {
       "maker_id": 28,
@@ -1370,8 +1308,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/6",
       "lastSeen": "2026/11/13",
-      "sinceLastAppearance": 24,
-      "sinceLastSeen": 17
+      "sinceLastAppearance": 25,
+      "sinceLastSeen": 18
     },
     "3389": {
       "maker_id": 6,
@@ -1396,8 +1334,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/5",
       "lastSeen": "2026/11/13",
-      "sinceLastAppearance": 25,
-      "sinceLastSeen": 17
+      "sinceLastAppearance": 26,
+      "sinceLastSeen": 18
     },
     "1399": {
       "maker_id": 6,
@@ -1422,8 +1360,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/14",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 16
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 17
     },
     "187": {
       "maker_id": 44,
@@ -1448,8 +1386,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/6",
       "lastSeen": "2026/11/14",
-      "sinceLastAppearance": 24,
-      "sinceLastSeen": 16
+      "sinceLastAppearance": 25,
+      "sinceLastSeen": 17
     },
     "451": {
       "maker_id": 38,
@@ -1474,8 +1412,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/5",
       "lastSeen": "2026/11/14",
-      "sinceLastAppearance": 25,
-      "sinceLastSeen": 16
+      "sinceLastAppearance": 26,
+      "sinceLastSeen": 17
     },
     "3466": {
       "maker_id": 13,
@@ -1500,8 +1438,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/5",
       "lastSeen": "2026/11/14",
-      "sinceLastAppearance": 25,
-      "sinceLastSeen": 16
+      "sinceLastAppearance": 26,
+      "sinceLastSeen": 17
     },
     "1461": {
       "maker_id": 28,
@@ -1533,8 +1471,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/5",
       "lastSeen": "2026/11/14",
-      "sinceLastAppearance": 25,
-      "sinceLastSeen": 16
+      "sinceLastAppearance": 26,
+      "sinceLastSeen": 17
     },
     "1378": {
       "maker_id": 110,
@@ -1551,8 +1489,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/9",
       "lastSeen": "2026/11/15",
-      "sinceLastAppearance": 21,
-      "sinceLastSeen": 15
+      "sinceLastAppearance": 22,
+      "sinceLastSeen": 16
     },
     "3453": {
       "maker_id": 6,
@@ -1577,8 +1515,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/15",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 15
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 16
     },
     "3530": {
       "maker_id": 3,
@@ -1603,8 +1541,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/7",
       "lastSeen": "2026/11/15",
-      "sinceLastAppearance": 23,
-      "sinceLastSeen": 15
+      "sinceLastAppearance": 24,
+      "sinceLastSeen": 16
     },
     "489": {
       "maker_id": 28,
@@ -1629,8 +1567,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/7",
       "lastSeen": "2026/11/15",
-      "sinceLastAppearance": 23,
-      "sinceLastSeen": 15
+      "sinceLastAppearance": 24,
+      "sinceLastSeen": 16
     },
     "3564": {
       "maker_id": 32,
@@ -1647,8 +1585,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/5",
       "lastSeen": "2026/11/15",
-      "sinceLastAppearance": 25,
-      "sinceLastSeen": 15
+      "sinceLastAppearance": 26,
+      "sinceLastSeen": 16
     },
     "41": {
       "maker_id": 7,
@@ -1673,8 +1611,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/9",
       "lastSeen": "2026/11/16",
-      "sinceLastAppearance": 21,
-      "sinceLastSeen": 14
+      "sinceLastAppearance": 22,
+      "sinceLastSeen": 15
     },
     "3344": {
       "maker_id": 6,
@@ -1699,8 +1637,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/16",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 14
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 15
     },
     "3524": {
       "maker_id": 28,
@@ -1725,8 +1663,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/16",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 14
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 15
     },
     "1933": {
       "maker_id": 3,
@@ -1743,8 +1681,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/16",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 14
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 15
     },
     "48": {
       "maker_id": 28,
@@ -1769,8 +1707,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/17",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 13
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 14
     },
     "37": {
       "maker_id": 15,
@@ -1795,8 +1733,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/11",
       "lastSeen": "2026/11/18",
-      "sinceLastAppearance": 19,
-      "sinceLastSeen": 12
+      "sinceLastAppearance": 20,
+      "sinceLastSeen": 13
     },
     "514": {
       "maker_id": 15,
@@ -1821,8 +1759,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/11",
       "lastSeen": "2026/11/18",
-      "sinceLastAppearance": 19,
-      "sinceLastSeen": 12
+      "sinceLastAppearance": 20,
+      "sinceLastSeen": 13
     },
     "931": {
       "maker_id": 25,
@@ -1847,8 +1785,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/9",
       "lastSeen": "2026/11/18",
-      "sinceLastAppearance": 21,
-      "sinceLastSeen": 12
+      "sinceLastAppearance": 22,
+      "sinceLastSeen": 13
     },
     "1448": {
       "maker_id": 28,
@@ -1880,8 +1818,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/12",
       "lastSeen": "2026/11/19",
-      "sinceLastAppearance": 18,
-      "sinceLastSeen": 11
+      "sinceLastAppearance": 19,
+      "sinceLastSeen": 12
     },
     "3424": {
       "maker_id": 25,
@@ -1906,8 +1844,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/13",
       "lastSeen": "2026/11/20",
-      "sinceLastAppearance": 17,
-      "sinceLastSeen": 10
+      "sinceLastAppearance": 18,
+      "sinceLastSeen": 11
     },
     "1480": {
       "maker_id": 7,
@@ -1932,8 +1870,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/12",
       "lastSeen": "2026/11/20",
-      "sinceLastAppearance": 18,
-      "sinceLastSeen": 10
+      "sinceLastAppearance": 19,
+      "sinceLastSeen": 11
     },
     "3432": {
       "maker_id": 38,
@@ -1958,8 +1896,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/12",
       "lastSeen": "2026/11/20",
-      "sinceLastAppearance": 18,
-      "sinceLastSeen": 10
+      "sinceLastAppearance": 19,
+      "sinceLastSeen": 11
     },
     "1773": {
       "maker_id": 46,
@@ -1976,8 +1914,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/10",
       "lastSeen": "2026/11/20",
-      "sinceLastAppearance": 20,
-      "sinceLastSeen": 10
+      "sinceLastAppearance": 21,
+      "sinceLastSeen": 11
     },
     "1578": {
       "maker_id": 3,
@@ -1994,8 +1932,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/15",
       "lastSeen": "2026/11/21",
-      "sinceLastAppearance": 15,
-      "sinceLastSeen": 9
+      "sinceLastAppearance": 16,
+      "sinceLastSeen": 10
     },
     "1528": {
       "maker_id": 22,
@@ -2012,8 +1950,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/12",
       "lastSeen": "2026/11/21",
-      "sinceLastAppearance": 18,
-      "sinceLastSeen": 9
+      "sinceLastAppearance": 19,
+      "sinceLastSeen": 10
     },
     "135": {
       "maker_id": 15,
@@ -2038,8 +1976,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/19",
       "lastSeen": "2026/11/22",
-      "sinceLastAppearance": 11,
-      "sinceLastSeen": 8
+      "sinceLastAppearance": 12,
+      "sinceLastSeen": 9
     },
     "3570": {
       "maker_id": 7,
@@ -2056,8 +1994,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/17",
       "lastSeen": "2026/11/22",
-      "sinceLastAppearance": 13,
-      "sinceLastSeen": 8
+      "sinceLastAppearance": 14,
+      "sinceLastSeen": 9
     },
     "655": {
       "maker_id": 6,
@@ -2082,8 +2020,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/22",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 8
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 9
     },
     "729": {
       "maker_id": 34,
@@ -2108,8 +2046,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/15",
       "lastSeen": "2026/11/22",
-      "sinceLastAppearance": 15,
-      "sinceLastSeen": 8
+      "sinceLastAppearance": 16,
+      "sinceLastSeen": 9
     },
     "1778": {
       "maker_id": 46,
@@ -2134,8 +2072,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/14",
       "lastSeen": "2026/11/22",
-      "sinceLastAppearance": 16,
-      "sinceLastSeen": 8
+      "sinceLastAppearance": 17,
+      "sinceLastSeen": 9
     },
     "3454": {
       "maker_id": 6,
@@ -2152,8 +2090,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/13",
       "lastSeen": "2026/11/22",
-      "sinceLastAppearance": 17,
-      "sinceLastSeen": 8
+      "sinceLastAppearance": 18,
+      "sinceLastSeen": 9
     },
     "1481": {
       "maker_id": 112,
@@ -2178,8 +2116,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/17",
       "lastSeen": "2026/11/23",
-      "sinceLastAppearance": 13,
-      "sinceLastSeen": 7
+      "sinceLastAppearance": 14,
+      "sinceLastSeen": 8
     },
     "203": {
       "maker_id": 15,
@@ -2204,8 +2142,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/23",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 7
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 8
     },
     "3603": {
       "maker_id": 34,
@@ -2222,8 +2160,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/23",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 7
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 8
     },
     "345": {
       "maker_id": 43,
@@ -2240,8 +2178,8 @@
       "isOld": null,
       "lastAppearance": "2026/11/14",
       "lastSeen": "2026/11/23",
-      "sinceLastAppearance": 16,
-      "sinceLastSeen": 7
+      "sinceLastAppearance": 17,
+      "sinceLastSeen": 8
     },
     "374": {
       "maker_id": 21,
@@ -2266,8 +2204,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/18",
       "lastSeen": "2026/11/24",
-      "sinceLastAppearance": 12,
-      "sinceLastSeen": 6
+      "sinceLastAppearance": 13,
+      "sinceLastSeen": 7
     },
     "3551": {
       "maker_id": 6,
@@ -2292,8 +2230,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/17",
       "lastSeen": "2026/11/24",
-      "sinceLastAppearance": 13,
-      "sinceLastSeen": 6
+      "sinceLastAppearance": 14,
+      "sinceLastSeen": 7
     },
     "173": {
       "maker_id": 34,
@@ -2318,8 +2256,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/17",
       "lastSeen": "2026/11/24",
-      "sinceLastAppearance": 13,
-      "sinceLastSeen": 6
+      "sinceLastAppearance": 14,
+      "sinceLastSeen": 7
     },
     "210": {
       "maker_id": 28,
@@ -2344,8 +2282,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/24",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 6
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 7
     },
     "1729": {
       "maker_id": 13,
@@ -2370,8 +2308,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/18",
       "lastSeen": "2026/11/26",
-      "sinceLastAppearance": 12,
-      "sinceLastSeen": 4
+      "sinceLastAppearance": 13,
+      "sinceLastSeen": 5
     },
     "3377": {
       "maker_id": 11,
@@ -2388,8 +2326,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/22",
       "lastSeen": "2026/11/27",
-      "sinceLastAppearance": 8,
-      "sinceLastSeen": 3
+      "sinceLastAppearance": 9,
+      "sinceLastSeen": 4
     },
     "1671": {
       "maker_id": 46,
@@ -2414,8 +2352,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/17",
       "lastSeen": "2026/11/27",
-      "sinceLastAppearance": 13,
-      "sinceLastSeen": 3
+      "sinceLastAppearance": 14,
+      "sinceLastSeen": 4
     },
     "1689": {
       "maker_id": 15,
@@ -2440,8 +2378,8 @@
       "isOld": null,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/27",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 3
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 4
     },
     "3567": {
       "maker_id": 34,
@@ -2458,8 +2396,8 @@
       "isOld": false,
       "lastAppearance": "2026/11/20",
       "lastSeen": "2026/11/28",
-      "sinceLastAppearance": 10,
-      "sinceLastSeen": 2
+      "sinceLastAppearance": 11,
+      "sinceLastSeen": 3
     },
     "3547": {
       "maker_id": 34,
@@ -2476,8 +2414,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/28",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 2
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 3
     },
     "533": {
       "maker_id": 18,
@@ -2494,8 +2432,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/24",
       "lastSeen": "2026/11/29",
-      "sinceLastAppearance": 6,
-      "sinceLastSeen": 1
+      "sinceLastAppearance": 7,
+      "sinceLastSeen": 2
     },
     "779": {
       "maker_id": 39,
@@ -2520,8 +2458,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/24",
       "lastSeen": "2026/11/29",
-      "sinceLastAppearance": 6,
-      "sinceLastSeen": 1
+      "sinceLastAppearance": 7,
+      "sinceLastSeen": 2
     },
     "3439": {
       "maker_id": 136,
@@ -2546,8 +2484,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/23",
       "lastSeen": "2026/11/29",
-      "sinceLastAppearance": 7,
-      "sinceLastSeen": 1
+      "sinceLastAppearance": 8,
+      "sinceLastSeen": 2
     },
     "3575": {
       "maker_id": 12,
@@ -2564,8 +2502,158 @@
       "isOld": true,
       "lastAppearance": "2026/11/18",
       "lastSeen": "2026/11/29",
-      "sinceLastAppearance": 12,
+      "sinceLastAppearance": 13,
+      "sinceLastSeen": 2
+    },
+    "3404": {
+      "maker_id": 136,
+      "maker_name": "Porsche",
+      "car_id": 3404,
+      "car_name": "911 Carrera RS CS (993) '95",
+      "car_group": "N",
+      "country_id": 5,
+      "country_name": "Germany",
+      "country_code": "de",
+      "engine_swaps": [
+        {
+          "maker_id": 136,
+          "maker_name": "Porsche",
+          "car_id": "3539",
+          "car_name": "911 GT3 RS (992) '22",
+          "engine_name": "MDYA-911"
+        }
+      ],
+      "price": 413800,
+      "price_jp": 41380000,
+      "isOld": true,
+      "lastAppearance": "2026/11/24",
+      "lastSeen": "2026/11/30",
+      "sinceLastAppearance": 7,
       "sinceLastSeen": 1
+    },
+    "1402": {
+      "maker_id": 11,
+      "maker_name": "Dodge",
+      "car_id": 1402,
+      "car_name": "Viper SRT10 Coupe '06",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [],
+      "price": 112200,
+      "price_jp": 11220000,
+      "isOld": false,
+      "lastAppearance": "2026/11/22",
+      "lastSeen": "2026/11/30",
+      "sinceLastAppearance": 9,
+      "sinceLastSeen": 1
+    },
+    "843": {
+      "maker_id": 43,
+      "maker_name": "Toyota",
+      "car_id": 843,
+      "car_name": "Supra 3.0GT Turbo A '88",
+      "car_group": "N",
+      "country_id": 2,
+      "country_name": "Japan",
+      "country_code": "jp",
+      "engine_swaps": [
+        {
+          "maker_id": 43,
+          "maker_name": "Toyota",
+          "car_id": "82",
+          "car_name": "Supra RZ '97",
+          "engine_name": "2JZ-GTE-Supra"
+        }
+      ],
+      "price": 115200,
+      "price_jp": 11520000,
+      "isOld": true,
+      "lastAppearance": "2026/11/20",
+      "lastSeen": "2026/11/30",
+      "sinceLastAppearance": 11,
+      "sinceLastSeen": 1
+    },
+    "1539": {
+      "maker_id": 116,
+      "maker_name": "Maserati",
+      "car_id": 1539,
+      "car_name": "GranTurismo S '08",
+      "car_group": "N",
+      "country_id": 7,
+      "country_name": "Italy",
+      "country_code": "it",
+      "engine_swaps": [],
+      "price": 146000,
+      "price_jp": 14600000,
+      "isOld": false,
+      "lastAppearance": "2026/11/18",
+      "lastSeen": "2026/11/30",
+      "sinceLastAppearance": 13,
+      "sinceLastSeen": 1
+    },
+    "942": {
+      "maker_id": 7,
+      "maker_name": "Chevrolet",
+      "car_id": 942,
+      "car_name": "Corvette ZR-1 (C4) '89",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [
+        {
+          "maker_id": 7,
+          "maker_name": "Chevrolet",
+          "car_id": "3449",
+          "car_name": "Corvette C7 ZR1 '19",
+          "engine_name": "LT5-Corvette-C7"
+        }
+      ],
+      "price": 90900,
+      "price_jp": 9090000,
+      "isOld": true,
+      "lastAppearance": "2026/12/1",
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 0,
+      "sinceLastSeen": 0
+    },
+    "3549": {
+      "maker_id": 69,
+      "maker_name": "Volvo",
+      "car_id": 3549,
+      "car_name": "240 SE Estate '93",
+      "car_group": "N",
+      "country_id": 12,
+      "country_name": "Sweden",
+      "country_code": "se",
+      "engine_swaps": [],
+      "price": 48600,
+      "price_jp": 4860000,
+      "isOld": true,
+      "lastAppearance": "2026/12/1",
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 0,
+      "sinceLastSeen": 0
+    },
+    "1973": {
+      "maker_id": 125,
+      "maker_name": "Abarth",
+      "car_id": 1973,
+      "car_name": "Abarth 500 '09",
+      "car_group": "N",
+      "country_id": 7,
+      "country_name": "Italy",
+      "country_code": "it",
+      "engine_swaps": [],
+      "price": 23500,
+      "price_jp": 2350000,
+      "isOld": false,
+      "lastAppearance": "2026/12/1",
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 0,
+      "sinceLastSeen": 0
     },
     "201": {
       "maker_id": 21,
@@ -2589,8 +2677,8 @@
       "price_jp": 2960000,
       "isOld": true,
       "lastAppearance": "2026/11/30",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 0,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 1,
       "sinceLastSeen": 0
     },
     "63": {
@@ -2615,8 +2703,8 @@
       "price_jp": 5020000,
       "isOld": true,
       "lastAppearance": "2026/11/30",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 0,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 1,
       "sinceLastSeen": 0
     },
     "1722": {
@@ -2633,8 +2721,8 @@
       "price_jp": 19390000,
       "isOld": false,
       "lastAppearance": "2026/11/29",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 1,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 2,
       "sinceLastSeen": 0
     },
     "3563": {
@@ -2659,8 +2747,8 @@
       "price_jp": 5510000,
       "isOld": true,
       "lastAppearance": "2026/11/29",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 1,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 2,
       "sinceLastSeen": 0
     },
     "967": {
@@ -2677,8 +2765,8 @@
       "price_jp": 6760000,
       "isOld": true,
       "lastAppearance": "2026/11/29",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 1,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 2,
       "sinceLastSeen": 0
     },
     "211": {
@@ -2703,8 +2791,8 @@
       "price_jp": 6880000,
       "isOld": true,
       "lastAppearance": "2026/11/28",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 2,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 3,
       "sinceLastSeen": 0
     },
     "102": {
@@ -2729,8 +2817,8 @@
       "price_jp": 17970000,
       "isOld": true,
       "lastAppearance": "2026/11/26",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 4,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 5,
       "sinceLastSeen": 0
     },
     "379": {
@@ -2755,8 +2843,8 @@
       "price_jp": 5710000,
       "isOld": true,
       "lastAppearance": "2026/11/26",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 4,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 5,
       "sinceLastSeen": 0
     },
     "3434": {
@@ -2773,8 +2861,8 @@
       "price_jp": 38740000,
       "isOld": true,
       "lastAppearance": "2026/11/26",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 4,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 5,
       "sinceLastSeen": 0
     },
     "137": {
@@ -2799,8 +2887,8 @@
       "price_jp": 1500000,
       "isOld": true,
       "lastAppearance": "2026/11/26",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 4,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 5,
       "sinceLastSeen": 0
     },
     "3384": {
@@ -2832,8 +2920,8 @@
       "price_jp": 4930000,
       "isOld": true,
       "lastAppearance": "2026/11/25",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 5,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 6,
       "sinceLastSeen": 0
     },
     "919": {
@@ -2865,8 +2953,8 @@
       "price_jp": 3250000,
       "isOld": true,
       "lastAppearance": "2026/11/25",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 5,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 6,
       "sinceLastSeen": 0
     },
     "3398": {
@@ -2883,8 +2971,8 @@
       "price_jp": 80880000,
       "isOld": false,
       "lastAppearance": "2026/11/25",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 5,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 6,
       "sinceLastSeen": 0
     },
     "1893": {
@@ -2901,33 +2989,7 @@
       "price_jp": 26540000,
       "isOld": false,
       "lastAppearance": "2026/11/25",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 5,
-      "sinceLastSeen": 0
-    },
-    "3404": {
-      "maker_id": 136,
-      "maker_name": "Porsche",
-      "car_id": 3404,
-      "car_name": "911 Carrera RS CS (993) '95",
-      "car_group": "N",
-      "country_id": 5,
-      "country_name": "Germany",
-      "country_code": "de",
-      "engine_swaps": [
-        {
-          "maker_id": 136,
-          "maker_name": "Porsche",
-          "car_id": "3539",
-          "car_name": "911 GT3 RS (992) '22",
-          "engine_name": "MDYA-911"
-        }
-      ],
-      "price": 413800,
-      "price_jp": 41380000,
-      "isOld": true,
-      "lastAppearance": "2026/11/24",
-      "lastSeen": "2026/11/30",
+      "lastSeen": "2026/12/01",
       "sinceLastAppearance": 6,
       "sinceLastSeen": 0
     },
@@ -2953,8 +3015,8 @@
       "price_jp": 22480000,
       "isOld": true,
       "lastAppearance": "2026/11/24",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 6,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 7,
       "sinceLastSeen": 0
     },
     "3573": {
@@ -2979,8 +3041,8 @@
       "price_jp": 2450000,
       "isOld": true,
       "lastAppearance": "2026/11/24",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 6,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 7,
       "sinceLastSeen": 0
     },
     "1537": {
@@ -2997,8 +3059,8 @@
       "price_jp": 2080000,
       "isOld": false,
       "lastAppearance": "2026/11/24",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 6,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 7,
       "sinceLastSeen": 0
     },
     "773": {
@@ -3023,8 +3085,8 @@
       "price_jp": 17110000,
       "isOld": true,
       "lastAppearance": "2026/11/24",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 6,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 7,
       "sinceLastSeen": 0
     },
     "1990": {
@@ -3041,25 +3103,7 @@
       "price_jp": 77800000,
       "isOld": true,
       "lastAppearance": "2026/11/23",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 7,
-      "sinceLastSeen": 0
-    },
-    "1402": {
-      "maker_id": 11,
-      "maker_name": "Dodge",
-      "car_id": 1402,
-      "car_name": "Viper SRT10 Coupe '06",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [],
-      "price": 112200,
-      "price_jp": 11220000,
-      "isOld": false,
-      "lastAppearance": "2026/11/22",
-      "lastSeen": "2026/11/30",
+      "lastSeen": "2026/12/01",
       "sinceLastAppearance": 8,
       "sinceLastSeen": 0
     },
@@ -3077,8 +3121,8 @@
       "price_jp": 34600000,
       "isOld": true,
       "lastAppearance": "2026/11/22",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 8,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 9,
       "sinceLastSeen": 0
     },
     "1507": {
@@ -3095,8 +3139,8 @@
       "price_jp": 31550000,
       "isOld": false,
       "lastAppearance": "2026/11/22",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 8,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 9,
       "sinceLastSeen": 0
     },
     "3385": {
@@ -3121,33 +3165,7 @@
       "price_jp": 21370000,
       "isOld": true,
       "lastAppearance": "2026/11/21",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 9,
-      "sinceLastSeen": 0
-    },
-    "843": {
-      "maker_id": 43,
-      "maker_name": "Toyota",
-      "car_id": 843,
-      "car_name": "Supra 3.0GT Turbo A '88",
-      "car_group": "N",
-      "country_id": 2,
-      "country_name": "Japan",
-      "country_code": "jp",
-      "engine_swaps": [
-        {
-          "maker_id": 43,
-          "maker_name": "Toyota",
-          "car_id": "82",
-          "car_name": "Supra RZ '97",
-          "engine_name": "2JZ-GTE-Supra"
-        }
-      ],
-      "price": 115200,
-      "price_jp": 11520000,
-      "isOld": true,
-      "lastAppearance": "2026/11/20",
-      "lastSeen": "2026/11/30",
+      "lastSeen": "2026/12/01",
       "sinceLastAppearance": 10,
       "sinceLastSeen": 0
     },
@@ -3180,26 +3198,8 @@
       "price_jp": 5760000,
       "isOld": true,
       "lastAppearance": "2026/11/20",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 10,
-      "sinceLastSeen": 0
-    },
-    "1539": {
-      "maker_id": 116,
-      "maker_name": "Maserati",
-      "car_id": 1539,
-      "car_name": "GranTurismo S '08",
-      "car_group": "N",
-      "country_id": 7,
-      "country_name": "Italy",
-      "country_code": "it",
-      "engine_swaps": [],
-      "price": 146000,
-      "price_jp": 14600000,
-      "isOld": false,
-      "lastAppearance": "2026/11/18",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 12,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 11,
       "sinceLastSeen": 0
     }
   },
@@ -3219,26 +3219,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/2",
       "lastSeen": "2026/09/08",
-      "sinceLastAppearance": 89,
-      "sinceLastSeen": 83
-    },
-    "3462": {
-      "maker_id": 52,
-      "maker_name": "Pontiac",
-      "car_id": 3462,
-      "car_name": "GTO 'The Judge' '69",
-      "car_group": "N",
-      "country_id": 3,
-      "country_name": "United States",
-      "country_code": "us",
-      "engine_swaps": [],
-      "price": 196000,
-      "price_jp": 19600000,
-      "isOld": true,
-      "lastAppearance": "2026/9/1",
-      "lastSeen": "2026/09/09",
       "sinceLastAppearance": 90,
-      "sinceLastSeen": 82
+      "sinceLastSeen": 84
     },
     "3556": {
       "maker_id": 22,
@@ -3255,8 +3237,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/3",
       "lastSeen": "2026/09/10",
-      "sinceLastAppearance": 88,
-      "sinceLastSeen": 81
+      "sinceLastAppearance": 89,
+      "sinceLastSeen": 82
     },
     "1986": {
       "maker_id": 34,
@@ -3281,8 +3263,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/2",
       "lastSeen": "2026/09/10",
-      "sinceLastAppearance": 89,
-      "sinceLastSeen": 81
+      "sinceLastAppearance": 90,
+      "sinceLastSeen": 82
     },
     "1582": {
       "maker_id": 112,
@@ -3299,8 +3281,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/3",
       "lastSeen": "2026/09/13",
-      "sinceLastAppearance": 88,
-      "sinceLastSeen": 78
+      "sinceLastAppearance": 89,
+      "sinceLastSeen": 79
     },
     "954": {
       "maker_id": 28,
@@ -3317,8 +3299,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/5",
       "lastSeen": "2026/09/14",
-      "sinceLastAppearance": 86,
-      "sinceLastSeen": 77
+      "sinceLastAppearance": 87,
+      "sinceLastSeen": 78
     },
     "3584": {
       "maker_id": 43,
@@ -3343,8 +3325,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/8",
       "lastSeen": "2026/09/15",
-      "sinceLastAppearance": 83,
-      "sinceLastSeen": 76
+      "sinceLastAppearance": 84,
+      "sinceLastSeen": 77
     },
     "2017": {
       "maker_id": 110,
@@ -3361,8 +3343,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/11",
       "lastSeen": "2026/09/17",
-      "sinceLastAppearance": 80,
-      "sinceLastSeen": 74
+      "sinceLastAppearance": 81,
+      "sinceLastSeen": 75
     },
     "3440": {
       "maker_id": 136,
@@ -3379,8 +3361,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/10",
       "lastSeen": "2026/09/17",
-      "sinceLastAppearance": 81,
-      "sinceLastSeen": 74
+      "sinceLastAppearance": 82,
+      "sinceLastSeen": 75
     },
     "2059": {
       "maker_id": 7,
@@ -3397,8 +3379,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/9",
       "lastSeen": "2026/09/17",
-      "sinceLastAppearance": 82,
-      "sinceLastSeen": 74
+      "sinceLastAppearance": 83,
+      "sinceLastSeen": 75
     },
     "665": {
       "maker_id": 55,
@@ -3423,8 +3405,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/12",
       "lastSeen": "2026/09/18",
-      "sinceLastAppearance": 79,
-      "sinceLastSeen": 73
+      "sinceLastAppearance": 80,
+      "sinceLastSeen": 74
     },
     "296": {
       "maker_id": 21,
@@ -3441,8 +3423,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/12",
       "lastSeen": "2026/09/19",
-      "sinceLastAppearance": 79,
-      "sinceLastSeen": 72
+      "sinceLastAppearance": 80,
+      "sinceLastSeen": 73
     },
     "3441": {
       "maker_id": 22,
@@ -3459,8 +3441,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/10",
       "lastSeen": "2026/09/19",
-      "sinceLastAppearance": 81,
-      "sinceLastSeen": 72
+      "sinceLastAppearance": 82,
+      "sinceLastSeen": 73
     },
     "1935": {
       "maker_id": 13,
@@ -3477,8 +3459,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/16",
       "lastSeen": "2026/09/23",
-      "sinceLastAppearance": 75,
-      "sinceLastSeen": 68
+      "sinceLastAppearance": 76,
+      "sinceLastSeen": 69
     },
     "1645": {
       "maker_id": 3,
@@ -3495,8 +3477,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/15",
       "lastSeen": "2026/09/23",
-      "sinceLastAppearance": 76,
-      "sinceLastSeen": 68
+      "sinceLastAppearance": 77,
+      "sinceLastSeen": 69
     },
     "3457": {
       "maker_id": 86,
@@ -3513,8 +3495,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/19",
       "lastSeen": "2026/09/25",
-      "sinceLastAppearance": 72,
-      "sinceLastSeen": 66
+      "sinceLastAppearance": 73,
+      "sinceLastSeen": 67
     },
     "1925": {
       "maker_id": 36,
@@ -3539,8 +3521,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/17",
       "lastSeen": "2026/09/25",
-      "sinceLastAppearance": 74,
-      "sinceLastSeen": 66
+      "sinceLastAppearance": 75,
+      "sinceLastSeen": 67
     },
     "3509": {
       "maker_id": 136,
@@ -3565,8 +3547,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/19",
       "lastSeen": "2026/09/26",
-      "sinceLastAppearance": 72,
-      "sinceLastSeen": 65
+      "sinceLastAppearance": 73,
+      "sinceLastSeen": 66
     },
     "3430": {
       "maker_id": 146,
@@ -3591,8 +3573,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/21",
       "lastSeen": "2026/09/29",
-      "sinceLastAppearance": 70,
-      "sinceLastSeen": 62
+      "sinceLastAppearance": 71,
+      "sinceLastSeen": 63
     },
     "837": {
       "maker_id": 28,
@@ -3617,8 +3599,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/21",
       "lastSeen": "2026/10/01",
-      "sinceLastAppearance": 70,
-      "sinceLastSeen": 60
+      "sinceLastAppearance": 71,
+      "sinceLastSeen": 61
     },
     "3514": {
       "maker_id": 9,
@@ -3643,8 +3625,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/25",
       "lastSeen": "2026/10/02",
-      "sinceLastAppearance": 66,
-      "sinceLastSeen": 59
+      "sinceLastAppearance": 67,
+      "sinceLastSeen": 60
     },
     "3525": {
       "maker_id": 15,
@@ -3661,8 +3643,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/27",
       "lastSeen": "2026/10/03",
-      "sinceLastAppearance": 64,
-      "sinceLastSeen": 58
+      "sinceLastAppearance": 65,
+      "sinceLastSeen": 59
     },
     "3437": {
       "maker_id": 140,
@@ -3679,8 +3661,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/27",
       "lastSeen": "2026/10/03",
-      "sinceLastAppearance": 64,
-      "sinceLastSeen": 58
+      "sinceLastAppearance": 65,
+      "sinceLastSeen": 59
     },
     "315": {
       "maker_id": 36,
@@ -3697,8 +3679,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/26",
       "lastSeen": "2026/10/03",
-      "sinceLastAppearance": 65,
-      "sinceLastSeen": 58
+      "sinceLastAppearance": 66,
+      "sinceLastSeen": 59
     },
     "31": {
       "maker_id": 7,
@@ -3723,8 +3705,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/28",
       "lastSeen": "2026/10/04",
-      "sinceLastAppearance": 63,
-      "sinceLastSeen": 57
+      "sinceLastAppearance": 64,
+      "sinceLastSeen": 58
     },
     "1927": {
       "maker_id": 5,
@@ -3741,8 +3723,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/25",
       "lastSeen": "2026/10/04",
-      "sinceLastAppearance": 66,
-      "sinceLastSeen": 57
+      "sinceLastAppearance": 67,
+      "sinceLastSeen": 58
     },
     "575": {
       "maker_id": 22,
@@ -3767,8 +3749,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/27",
       "lastSeen": "2026/10/06",
-      "sinceLastAppearance": 64,
-      "sinceLastSeen": 55
+      "sinceLastAppearance": 65,
+      "sinceLastSeen": 56
     },
     "3446": {
       "maker_id": 136,
@@ -3785,8 +3767,8 @@
       "isOld": true,
       "lastAppearance": "2026/9/28",
       "lastSeen": "2026/10/07",
-      "sinceLastAppearance": 63,
-      "sinceLastSeen": 54
+      "sinceLastAppearance": 64,
+      "sinceLastSeen": 55
     },
     "140": {
       "maker_id": 15,
@@ -3803,8 +3785,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/1",
       "lastSeen": "2026/10/09",
-      "sinceLastAppearance": 60,
-      "sinceLastSeen": 52
+      "sinceLastAppearance": 61,
+      "sinceLastSeen": 53
     },
     "3428": {
       "maker_id": 22,
@@ -3821,8 +3803,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/3",
       "lastSeen": "2026/10/10",
-      "sinceLastAppearance": 58,
-      "sinceLastSeen": 51
+      "sinceLastAppearance": 59,
+      "sinceLastSeen": 52
     },
     "3538": {
       "maker_id": 11,
@@ -3847,8 +3829,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/5",
       "lastSeen": "2026/10/12",
-      "sinceLastAppearance": 56,
-      "sinceLastSeen": 49
+      "sinceLastAppearance": 57,
+      "sinceLastSeen": 50
     },
     "387": {
       "maker_id": 22,
@@ -3865,8 +3847,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/4",
       "lastSeen": "2026/10/12",
-      "sinceLastAppearance": 57,
-      "sinceLastSeen": 49
+      "sinceLastAppearance": 58,
+      "sinceLastSeen": 50
     },
     "485": {
       "maker_id": 28,
@@ -3883,8 +3865,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/6",
       "lastSeen": "2026/10/13",
-      "sinceLastAppearance": 55,
-      "sinceLastSeen": 48
+      "sinceLastAppearance": 56,
+      "sinceLastSeen": 49
     },
     "1931": {
       "maker_id": 110,
@@ -3901,8 +3883,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/5",
       "lastSeen": "2026/10/14",
-      "sinceLastAppearance": 56,
-      "sinceLastSeen": 47
+      "sinceLastAppearance": 57,
+      "sinceLastSeen": 48
     },
     "3445": {
       "maker_id": 4,
@@ -3919,8 +3901,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/9",
       "lastSeen": "2026/10/16",
-      "sinceLastAppearance": 52,
-      "sinceLastSeen": 45
+      "sinceLastAppearance": 53,
+      "sinceLastSeen": 46
     },
     "1926": {
       "maker_id": 36,
@@ -3937,8 +3919,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/8",
       "lastSeen": "2026/10/17",
-      "sinceLastAppearance": 53,
-      "sinceLastSeen": 44
+      "sinceLastAppearance": 54,
+      "sinceLastSeen": 45
     },
     "3557": {
       "maker_id": 22,
@@ -3955,8 +3937,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/13",
       "lastSeen": "2026/10/18",
-      "sinceLastAppearance": 48,
-      "sinceLastSeen": 43
+      "sinceLastAppearance": 49,
+      "sinceLastSeen": 44
     },
     "1470": {
       "maker_id": 43,
@@ -3973,8 +3955,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/12",
       "lastSeen": "2026/10/18",
-      "sinceLastAppearance": 49,
-      "sinceLastSeen": 43
+      "sinceLastAppearance": 50,
+      "sinceLastSeen": 44
     },
     "3376": {
       "maker_id": 17,
@@ -3991,8 +3973,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/14",
       "lastSeen": "2026/10/19",
-      "sinceLastAppearance": 47,
-      "sinceLastSeen": 42
+      "sinceLastAppearance": 48,
+      "sinceLastSeen": 43
     },
     "3490": {
       "maker_id": 136,
@@ -4009,8 +3991,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/14",
       "lastSeen": "2026/10/19",
-      "sinceLastAppearance": 47,
-      "sinceLastSeen": 42
+      "sinceLastAppearance": 48,
+      "sinceLastSeen": 43
     },
     "116": {
       "maker_id": 43,
@@ -4027,8 +4009,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/14",
       "lastSeen": "2026/10/20",
-      "sinceLastAppearance": 47,
-      "sinceLastSeen": 41
+      "sinceLastAppearance": 48,
+      "sinceLastSeen": 42
     },
     "1975": {
       "maker_id": 21,
@@ -4045,8 +4027,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/15",
       "lastSeen": "2026/10/22",
-      "sinceLastAppearance": 46,
-      "sinceLastSeen": 39
+      "sinceLastAppearance": 47,
+      "sinceLastSeen": 40
     },
     "1484": {
       "maker_id": 112,
@@ -4063,8 +4045,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/18",
       "lastSeen": "2026/10/24",
-      "sinceLastAppearance": 43,
-      "sinceLastSeen": 37
+      "sinceLastAppearance": 44,
+      "sinceLastSeen": 38
     },
     "3475": {
       "maker_id": 117,
@@ -4081,8 +4063,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/16",
       "lastSeen": "2026/10/24",
-      "sinceLastAppearance": 45,
-      "sinceLastSeen": 37
+      "sinceLastAppearance": 46,
+      "sinceLastSeen": 38
     },
     "3520": {
       "maker_id": 155,
@@ -4107,8 +4089,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/15",
       "lastSeen": "2026/10/25",
-      "sinceLastAppearance": 46,
-      "sinceLastSeen": 36
+      "sinceLastAppearance": 47,
+      "sinceLastSeen": 37
     },
     "1984": {
       "maker_id": 117,
@@ -4125,8 +4107,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/15",
       "lastSeen": "2026/10/25",
-      "sinceLastAppearance": 46,
-      "sinceLastSeen": 36
+      "sinceLastAppearance": 47,
+      "sinceLastSeen": 37
     },
     "543": {
       "maker_id": 17,
@@ -4151,8 +4133,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 35
     },
     "761": {
       "maker_id": 18,
@@ -4169,8 +4151,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/19",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 42,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 43,
+      "sinceLastSeen": 35
     },
     "3493": {
       "maker_id": 28,
@@ -4187,8 +4169,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/19",
       "lastSeen": "2026/10/27",
-      "sinceLastAppearance": 42,
-      "sinceLastSeen": 34
+      "sinceLastAppearance": 43,
+      "sinceLastSeen": 35
     },
     "3489": {
       "maker_id": 116,
@@ -4205,8 +4187,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/20",
       "lastSeen": "2026/10/28",
-      "sinceLastAppearance": 41,
-      "sinceLastSeen": 33
+      "sinceLastAppearance": 42,
+      "sinceLastSeen": 34
     },
     "683": {
       "maker_id": 15,
@@ -4223,8 +4205,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/15",
       "lastSeen": "2026/10/28",
-      "sinceLastAppearance": 46,
-      "sinceLastSeen": 33
+      "sinceLastAppearance": 47,
+      "sinceLastSeen": 34
     },
     "1900": {
       "maker_id": 55,
@@ -4241,8 +4223,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/22",
       "lastSeen": "2026/10/29",
-      "sinceLastAppearance": 39,
-      "sinceLastSeen": 32
+      "sinceLastAppearance": 40,
+      "sinceLastSeen": 33
     },
     "3421": {
       "maker_id": 116,
@@ -4259,8 +4241,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/29",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 32
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 33
     },
     "365": {
       "maker_id": 3,
@@ -4277,8 +4259,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/21",
       "lastSeen": "2026/10/30",
-      "sinceLastAppearance": 40,
-      "sinceLastSeen": 31
+      "sinceLastAppearance": 41,
+      "sinceLastSeen": 32
     },
     "1565": {
       "maker_id": 13,
@@ -4295,8 +4277,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/24",
       "lastSeen": "2026/11/01",
-      "sinceLastAppearance": 37,
-      "sinceLastSeen": 29
+      "sinceLastAppearance": 38,
+      "sinceLastSeen": 30
     },
     "3362": {
       "maker_id": 110,
@@ -4313,8 +4295,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/26",
       "lastSeen": "2026/11/02",
-      "sinceLastAppearance": 35,
-      "sinceLastSeen": 28
+      "sinceLastAppearance": 36,
+      "sinceLastSeen": 29
     },
     "3519": {
       "maker_id": 136,
@@ -4331,8 +4313,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/05",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 25
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 26
     },
     "3373": {
       "maker_id": 136,
@@ -4349,8 +4331,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/05",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 25
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 26
     },
     "3375": {
       "maker_id": 136,
@@ -4375,8 +4357,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/29",
       "lastSeen": "2026/11/06",
-      "sinceLastAppearance": 32,
-      "sinceLastSeen": 24
+      "sinceLastAppearance": 33,
+      "sinceLastSeen": 25
     },
     "2011": {
       "maker_id": 110,
@@ -4393,8 +4375,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/31",
       "lastSeen": "2026/11/07",
-      "sinceLastAppearance": 30,
-      "sinceLastSeen": 23
+      "sinceLastAppearance": 31,
+      "sinceLastSeen": 24
     },
     "3400": {
       "maker_id": 136,
@@ -4411,8 +4393,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/30",
       "lastSeen": "2026/11/07",
-      "sinceLastAppearance": 31,
-      "sinceLastSeen": 23
+      "sinceLastAppearance": 32,
+      "sinceLastSeen": 24
     },
     "818": {
       "maker_id": 7,
@@ -4437,8 +4419,8 @@
       "isOld": true,
       "lastAppearance": "2026/10/31",
       "lastSeen": "2026/11/08",
-      "sinceLastAppearance": 30,
-      "sinceLastSeen": 22
+      "sinceLastAppearance": 31,
+      "sinceLastSeen": 23
     },
     "3361": {
       "maker_id": 17,
@@ -4455,8 +4437,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/1",
       "lastSeen": "2026/11/10",
-      "sinceLastAppearance": 29,
-      "sinceLastSeen": 20
+      "sinceLastAppearance": 30,
+      "sinceLastSeen": 21
     },
     "3410": {
       "maker_id": 136,
@@ -4473,8 +4455,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/4",
       "lastSeen": "2026/11/11",
-      "sinceLastAppearance": 26,
-      "sinceLastSeen": 19
+      "sinceLastAppearance": 27,
+      "sinceLastSeen": 20
     },
     "36": {
       "maker_id": 7,
@@ -4491,8 +4473,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/3",
       "lastSeen": "2026/11/11",
-      "sinceLastAppearance": 27,
-      "sinceLastSeen": 19
+      "sinceLastAppearance": 28,
+      "sinceLastSeen": 20
     },
     "1069": {
       "maker_id": 93,
@@ -4509,8 +4491,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/4",
       "lastSeen": "2026/11/12",
-      "sinceLastAppearance": 26,
-      "sinceLastSeen": 18
+      "sinceLastAppearance": 27,
+      "sinceLastSeen": 19
     },
     "3429": {
       "maker_id": 28,
@@ -4542,8 +4524,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/7",
       "lastSeen": "2026/11/13",
-      "sinceLastAppearance": 23,
-      "sinceLastSeen": 17
+      "sinceLastAppearance": 24,
+      "sinceLastSeen": 18
     },
     "3444": {
       "maker_id": 13,
@@ -4568,8 +4550,8 @@
       "isOld": null,
       "lastAppearance": "2026/11/7",
       "lastSeen": "2026/11/14",
-      "sinceLastAppearance": 23,
-      "sinceLastSeen": 16
+      "sinceLastAppearance": 24,
+      "sinceLastSeen": 17
     },
     "2018": {
       "maker_id": 110,
@@ -4586,8 +4568,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/8",
       "lastSeen": "2026/11/15",
-      "sinceLastAppearance": 22,
-      "sinceLastSeen": 15
+      "sinceLastAppearance": 23,
+      "sinceLastSeen": 16
     },
     "1540": {
       "maker_id": 117,
@@ -4604,8 +4586,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/9",
       "lastSeen": "2026/11/16",
-      "sinceLastAppearance": 21,
-      "sinceLastSeen": 14
+      "sinceLastAppearance": 22,
+      "sinceLastSeen": 15
     },
     "1551": {
       "maker_id": 110,
@@ -4622,8 +4604,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/9",
       "lastSeen": "2026/11/17",
-      "sinceLastAppearance": 21,
-      "sinceLastSeen": 13
+      "sinceLastAppearance": 22,
+      "sinceLastSeen": 14
     },
     "836": {
       "maker_id": 28,
@@ -4648,8 +4630,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/10",
       "lastSeen": "2026/11/19",
-      "sinceLastAppearance": 20,
-      "sinceLastSeen": 11
+      "sinceLastAppearance": 21,
+      "sinceLastSeen": 12
     },
     "3363": {
       "maker_id": 4,
@@ -4666,8 +4648,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/14",
       "lastSeen": "2026/11/20",
-      "sinceLastAppearance": 16,
-      "sinceLastSeen": 10
+      "sinceLastAppearance": 17,
+      "sinceLastSeen": 11
     },
     "105": {
       "maker_id": 32,
@@ -4684,8 +4666,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/12",
       "lastSeen": "2026/11/20",
-      "sinceLastAppearance": 18,
-      "sinceLastSeen": 10
+      "sinceLastAppearance": 19,
+      "sinceLastSeen": 11
     },
     "3505": {
       "maker_id": 140,
@@ -4702,8 +4684,8 @@
       "isOld": null,
       "lastAppearance": "2026/11/13",
       "lastSeen": "2026/11/21",
-      "sinceLastAppearance": 17,
-      "sinceLastSeen": 9
+      "sinceLastAppearance": 18,
+      "sinceLastSeen": 10
     },
     "3397": {
       "maker_id": 22,
@@ -4720,8 +4702,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/13",
       "lastSeen": "2026/11/23",
-      "sinceLastAppearance": 17,
-      "sinceLastSeen": 7
+      "sinceLastAppearance": 18,
+      "sinceLastSeen": 8
     },
     "3487": {
       "maker_id": 13,
@@ -4746,8 +4728,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/17",
       "lastSeen": "2026/11/24",
-      "sinceLastAppearance": 13,
-      "sinceLastSeen": 6
+      "sinceLastAppearance": 14,
+      "sinceLastSeen": 7
     },
     "1932": {
       "maker_id": 125,
@@ -4764,8 +4746,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/15",
       "lastSeen": "2026/11/24",
-      "sinceLastAppearance": 15,
-      "sinceLastSeen": 6
+      "sinceLastAppearance": 16,
+      "sinceLastSeen": 7
     },
     "781": {
       "maker_id": 43,
@@ -4782,8 +4764,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/19",
       "lastSeen": "2026/11/26",
-      "sinceLastAppearance": 11,
-      "sinceLastSeen": 4
+      "sinceLastAppearance": 12,
+      "sinceLastSeen": 5
     },
     "3415": {
       "maker_id": 3,
@@ -4800,8 +4782,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/16",
       "lastSeen": "2026/11/26",
-      "sinceLastAppearance": 14,
-      "sinceLastSeen": 4
+      "sinceLastAppearance": 15,
+      "sinceLastSeen": 5
     },
     "1067": {
       "maker_id": 17,
@@ -4818,8 +4800,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/18",
       "lastSeen": "2026/11/27",
-      "sinceLastAppearance": 12,
-      "sinceLastSeen": 3
+      "sinceLastAppearance": 13,
+      "sinceLastSeen": 4
     },
     "998": {
       "maker_id": 22,
@@ -4836,8 +4818,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/24",
       "lastSeen": "2026/11/29",
-      "sinceLastAppearance": 6,
-      "sinceLastSeen": 1
+      "sinceLastAppearance": 7,
+      "sinceLastSeen": 2
     },
     "3591": {
       "maker_id": 34,
@@ -4854,8 +4836,8 @@
       "isOld": true,
       "lastAppearance": "2026/11/24",
       "lastSeen": "2026/11/29",
-      "sinceLastAppearance": 6,
-      "sinceLastSeen": 1
+      "sinceLastAppearance": 7,
+      "sinceLastSeen": 2
     },
     "3464": {
       "maker_id": 7,
@@ -4880,8 +4862,62 @@
       "isOld": true,
       "lastAppearance": "2026/11/21",
       "lastSeen": "2026/11/29",
+      "sinceLastAppearance": 10,
+      "sinceLastSeen": 2
+    },
+    "216": {
+      "maker_id": 6,
+      "maker_name": "BMW",
+      "car_id": 216,
+      "car_name": "McLaren F1 GTR Race Car '97",
+      "car_group": "2",
+      "country_id": 5,
+      "country_name": "Germany",
+      "country_code": "de",
+      "engine_swaps": [],
+      "price": 20000000,
+      "price_jp": 2000000000,
+      "isOld": true,
+      "lastAppearance": "2026/11/23",
+      "lastSeen": "2026/11/30",
+      "sinceLastAppearance": 8,
+      "sinceLastSeen": 1
+    },
+    "2010": {
+      "maker_id": 110,
+      "maker_name": "Ferrari",
+      "car_id": 2010,
+      "car_name": "250 GTO '62",
+      "car_group": "X",
+      "country_id": 7,
+      "country_name": "Italy",
+      "country_code": "it",
+      "engine_swaps": [],
+      "price": 20000000,
+      "price_jp": 2000000000,
+      "isOld": true,
+      "lastAppearance": "2026/11/22",
+      "lastSeen": "2026/11/30",
       "sinceLastAppearance": 9,
       "sinceLastSeen": 1
+    },
+    "3462": {
+      "maker_id": 52,
+      "maker_name": "Pontiac",
+      "car_id": 3462,
+      "car_name": "GTO 'The Judge' '69",
+      "car_group": "N",
+      "country_id": 3,
+      "country_name": "United States",
+      "country_code": "us",
+      "engine_swaps": [],
+      "price": 190000,
+      "price_jp": 19000000,
+      "isOld": true,
+      "lastAppearance": "2026/12/1",
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 0,
+      "sinceLastSeen": 0
     },
     "3365": {
       "maker_id": 136,
@@ -4905,8 +4941,8 @@
       "price_jp": 140000000,
       "isOld": true,
       "lastAppearance": "2026/11/29",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 1,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 2,
       "sinceLastSeen": 0
     },
     "1409": {
@@ -4931,8 +4967,8 @@
       "price_jp": 425000000,
       "isOld": true,
       "lastAppearance": "2026/11/28",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 2,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 3,
       "sinceLastSeen": 0
     },
     "1543": {
@@ -4964,8 +5000,8 @@
       "price_jp": 16800000,
       "isOld": true,
       "lastAppearance": "2026/11/28",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 2,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 3,
       "sinceLastSeen": 0
     },
     "3388": {
@@ -4982,8 +5018,8 @@
       "price_jp": 70000000,
       "isOld": true,
       "lastAppearance": "2026/11/26",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 4,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 5,
       "sinceLastSeen": 0
     },
     "604": {
@@ -5000,8 +5036,8 @@
       "price_jp": 100000000,
       "isOld": true,
       "lastAppearance": "2026/11/26",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 4,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 5,
       "sinceLastSeen": 0
     },
     "808": {
@@ -5026,44 +5062,8 @@
       "price_jp": 170000000,
       "isOld": true,
       "lastAppearance": "2026/11/25",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 5,
-      "sinceLastSeen": 0
-    },
-    "216": {
-      "maker_id": 6,
-      "maker_name": "BMW",
-      "car_id": 216,
-      "car_name": "McLaren F1 GTR Race Car '97",
-      "car_group": "2",
-      "country_id": 5,
-      "country_name": "Germany",
-      "country_code": "de",
-      "engine_swaps": [],
-      "price": 20000000,
-      "price_jp": 2000000000,
-      "isOld": true,
-      "lastAppearance": "2026/11/23",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 7,
-      "sinceLastSeen": 0
-    },
-    "2010": {
-      "maker_id": 110,
-      "maker_name": "Ferrari",
-      "car_id": 2010,
-      "car_name": "250 GTO '62",
-      "car_group": "X",
-      "country_id": 7,
-      "country_name": "Italy",
-      "country_code": "it",
-      "engine_swaps": [],
-      "price": 20000000,
-      "price_jp": 2000000000,
-      "isOld": true,
-      "lastAppearance": "2026/11/22",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 8,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 6,
       "sinceLastSeen": 0
     },
     "1553": {
@@ -5080,8 +5080,8 @@
       "price_jp": 1200000000,
       "isOld": true,
       "lastAppearance": "2026/11/22",
-      "lastSeen": "2026/11/30",
-      "sinceLastAppearance": 8,
+      "lastSeen": "2026/12/01",
+      "sinceLastAppearance": 9,
       "sinceLastSeen": 0
     }
   }
